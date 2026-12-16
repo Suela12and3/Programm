@@ -1,0 +1,185 @@
+﻿2026-12-16T10:39:40.0754378Z Current runner version: '2.338.2'
+2026-12-16T10:39:40.0776165Z ##[group]Runner Image Provisioner
+2026-12-16T10:39:40.0776972Z Hosted Compute Agent
+2026-12-16T10:39:40.0777410Z Version: 20261111.635
+2026-12-16T10:39:40.0777890Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-16T10:39:40.0778447Z Build Date: 2026-11-11T01:49:01Z
+2026-12-16T10:39:40.0779217Z Worker ID: {a0165d93-bff4-4a78-ac45-5f5f38bab58a}
+2026-12-16T10:39:40.0779873Z Region: centralus
+2026-12-16T10:39:40.0780293Z Cloud: Azure
+2026-12-16T10:39:40.0780686Z ##[endgroup]
+2026-12-16T10:39:40.0781955Z ##[group]Operating System
+2026-12-16T10:39:40.0782420Z Ubuntu
+2026-12-16T10:39:40.0782847Z 26.04.1
+2026-12-16T10:39:40.0783261Z LTS
+2026-12-16T10:39:40.0783634Z ##[endgroup]
+2026-12-16T10:39:40.0784159Z ##[group]Runner Image
+2026-12-16T10:39:40.0784609Z Image: ubuntu-26.04
+2026-12-16T10:39:40.0785051Z Version: 20261129.15.1
+2026-12-16T10:39:40.0786043Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-16T10:39:40.0787188Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+2026-12-16T10:39:40.0787892Z ##[endgroup]
+2026-12-16T10:39:40.0788833Z ##[group]GITHUB_TOKEN Permissions
+2026-12-16T10:39:40.0791174Z Contents: read
+2026-12-16T10:39:40.0791935Z Metadata: read
+2026-12-16T10:39:40.0792393Z Packages: read
+2026-12-16T10:39:40.0792846Z ##[endgroup]
+2026-12-16T10:39:40.0794551Z Secret source: Actions
+2026-12-16T10:39:40.0795211Z Cache mode: write
+2026-12-16T10:39:40.0795747Z Prepare workflow directory
+2026-12-16T10:39:40.1069325Z Prepare all required actions
+2026-12-16T10:39:40.1127694Z Getting action download info
+2026-12-16T10:39:40.5074666Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-16T10:39:40.6029614Z Download action repository 'actions/setup-java@v4' (SHA:cf277c60eb25467037889841efdb72551f06f6c3)
+2026-12-16T10:39:41.1986415Z Complete job name: build-and-lint
+2026-12-16T10:39:41.2628701Z ##[group]Run actions/checkout@v4
+2026-12-16T10:39:41.2629731Z with:
+2026-12-16T10:39:41.2630282Z   repository: Suela12and3/Programmentwicklung-
+2026-12-16T10:39:41.2633569Z   token: ***
+2026-12-16T10:39:41.2633997Z   ssh-strict: true
+2026-12-16T10:39:41.2634411Z   ssh-user: git
+2026-12-16T10:39:41.2634817Z   persist-credentials: true
+2026-12-16T10:39:41.2635295Z   clean: true
+2026-12-16T10:39:41.2635717Z   sparse-checkout-cone-mode: true
+2026-12-16T10:39:41.2636261Z   fetch-depth: 1
+2026-12-16T10:39:41.2636667Z   fetch-tags: false
+2026-12-16T10:39:41.2637071Z   show-progress: true
+2026-12-16T10:39:41.2637896Z   lfs: false
+2026-12-16T10:39:41.2638322Z   submodules: false
+2026-12-16T10:39:41.2638756Z   set-safe-directory: true
+2026-12-16T10:39:41.2639408Z   allow-unsafe-pr-checkout: false
+2026-12-16T10:39:41.2640105Z ##[endgroup]
+2026-12-16T10:39:41.4976177Z Syncing repository: Suela12and3/Programmentwicklung-
+2026-12-16T10:39:41.4978704Z ##[group]Getting Git version info
+2026-12-16T10:39:41.4980305Z Working directory is '/home/runner/work/Programmentwicklung-/Programmentwicklung-'
+2026-12-16T10:39:41.4981990Z [command]/usr/bin/git version
+2026-12-16T10:39:41.4990730Z git version 2.56.1
+2026-12-16T10:39:41.5004872Z ##[endgroup]
+2026-12-16T10:39:41.5019797Z Temporarily overriding HOME='/home/runner/work/_temp/f6cc5d24-27f5-4c57-92e8-2e8d011be26c' before making global git config changes
+2026-12-16T10:39:41.5025771Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-16T10:39:41.5027258Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Programmentwicklung-/Programmentwicklung-
+2026-12-16T10:39:41.5077278Z Deleting the contents of '/home/runner/work/Programmentwicklung-/Programmentwicklung-'
+2026-12-16T10:39:41.5081351Z ##[group]Initializing the repository
+2026-12-16T10:39:41.5085078Z [command]/usr/bin/git init /home/runner/work/Programmentwicklung-/Programmentwicklung-
+2026-12-16T10:39:41.5181522Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-16T10:39:41.5183533Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-16T10:39:41.5184864Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-16T10:39:41.5185949Z hint: call:
+2026-12-16T10:39:41.5186652Z hint:
+2026-12-16T10:39:41.5187414Z hint: 	git config --global init.defaultBranch <name>
+2026-12-16T10:39:41.5188357Z hint:
+2026-12-16T10:39:41.5189568Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-16T10:39:41.5190752Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-16T10:39:41.5191664Z hint:
+2026-12-16T10:39:41.5192237Z hint: 	git branch -m <name>
+2026-12-16T10:39:41.5192800Z hint:
+2026-12-16T10:39:41.5193521Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-16T10:39:41.5194837Z Initialized empty Git repository in /home/runner/work/Programmentwicklung-/Programmentwicklung-/.git/
+2026-12-16T10:39:41.5198901Z [command]/usr/bin/git remote add origin https://github.com/Suela12and3/Programmentwicklung-
+2026-12-16T10:39:41.5246916Z ##[endgroup]
+2026-12-16T10:39:41.5247981Z ##[group]Disabling automatic garbage collection
+2026-12-16T10:39:41.5250598Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-16T10:39:41.5285569Z ##[endgroup]
+2026-12-16T10:39:41.5286869Z ##[group]Setting up auth
+2026-12-16T10:39:41.5291196Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-16T10:39:41.5329668Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-16T10:39:41.5755049Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-16T10:39:41.5786473Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-16T10:39:41.5977712Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-16T10:39:41.6002810Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-16T10:39:41.6176065Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-16T10:39:41.6389986Z ##[endgroup]
+2026-12-16T10:39:41.6390828Z ##[group]Fetching the repository
+2026-12-16T10:39:41.6397387Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +fb51856bc3e24a061c212c074ed146cd1c5d4bff:refs/remotes/origin/main
+2026-12-16T10:39:41.9320901Z From https://github.com/Suela12and3/Programmentwicklung-
+2026-12-16T10:39:41.9323290Z  * [new ref]         fb51856bc3e24a061c212c074ed146cd1c5d4bff -> origin/main
+2026-12-16T10:39:41.9328457Z ##[endgroup]
+2026-12-16T10:39:41.9330580Z ##[group]Determining the checkout info
+2026-12-16T10:39:41.9332813Z ##[endgroup]
+2026-12-16T10:39:41.9334278Z [command]/usr/bin/git sparse-checkout disable
+2026-12-16T10:39:41.9381451Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-16T10:39:41.9405759Z ##[group]Checking out the ref
+2026-12-16T10:39:41.9408823Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-16T10:39:41.9457707Z Switched to a new branch 'main'
+2026-12-16T10:39:41.9462051Z branch 'main' set up to track 'origin/main'.
+2026-12-16T10:39:41.9466182Z ##[endgroup]
+2026-12-16T10:39:41.9497438Z [command]/usr/bin/git log -1 --format=%H
+2026-12-16T10:39:41.9514537Z fb51856bc3e24a061c212c074ed146cd1c5d4bff
+2026-12-16T10:39:41.9850439Z ##[group]Run actions/setup-java@v4
+2026-12-16T10:39:41.9851365Z with:
+2026-12-16T10:39:41.9852086Z   distribution: temurin
+2026-12-16T10:39:41.9852910Z   java-version: 21
+2026-12-16T10:39:41.9853684Z   java-package: jdk
+2026-12-16T10:39:41.9854587Z   check-latest: false
+2026-12-16T10:39:41.9855375Z   server-id: github
+2026-12-16T10:39:41.9856166Z   server-username: GITHUB_ACTOR
+2026-12-16T10:39:41.9857067Z   server-password: GITHUB_TOKEN
+2026-12-16T10:39:41.9857965Z   overwrite-settings: true
+2026-12-16T10:39:41.9858816Z   job-status: success
+2026-12-16T10:39:41.9865929Z   token: ***
+2026-12-16T10:39:41.9866680Z ##[endgroup]
+2026-12-16T10:39:42.1290898Z ##[warning]setup-java v4 is deprecated and will no longer receive updates. Please migrate to actions/setup-java@v5.
+2026-12-16T10:39:42.1299456Z ##[group]Installed distributions
+2026-12-16T10:39:42.1331126Z Resolved Java 21.0.13+2 from tool-cache
+2026-12-16T10:39:42.1332422Z Setting Java 21.0.13+2 as the default
+2026-12-16T10:39:42.1340423Z (node:2097) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-16T10:39:42.1342519Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-16T10:39:42.1344669Z Creating toolchains.xml for JDK version 21 from temurin
+2026-12-16T10:39:42.1417947Z Writing to /home/runner/.m2/toolchains.xml
+2026-12-16T10:39:42.1418897Z 
+2026-12-16T10:39:42.1419463Z Java configuration:
+2026-12-16T10:39:42.1420890Z   Distribution: temurin
+2026-12-16T10:39:42.1421781Z   Version: 21.0.13+2
+2026-12-16T10:39:42.1422920Z   Path: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-16T10:39:42.1424018Z 
+2026-12-16T10:39:42.1425346Z ##[endgroup]
+2026-12-16T10:39:42.1442948Z Creating settings.xml with server-id: github
+2026-12-16T10:39:42.1467380Z Writing to /home/runner/.m2/settings.xml
+2026-12-16T10:39:42.1703436Z ##[group]Run java -version
+2026-12-16T10:39:42.1704459Z [36;1mjava -version[0m
+2026-12-16T10:39:42.1737138Z shell: /usr/bin/bash -e {0}
+2026-12-16T10:39:42.1738228Z env:
+2026-12-16T10:39:42.1739704Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-16T10:39:42.1741940Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-16T10:39:42.1743526Z ##[endgroup]
+2026-12-16T10:39:43.3806773Z openjdk version "21.0.13.1" 2026-11-17 LTS
+2026-12-16T10:39:43.3807619Z OpenJDK Runtime Environment Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS)
+2026-12-16T10:39:43.3808392Z OpenJDK 64-Bit Server VM Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS, mixed mode, sharing)
+2026-12-16T10:39:43.4083313Z ##[group]Run javac NumberCalculator.java
+2026-12-16T10:39:43.4083770Z [36;1mjavac NumberCalculator.java[0m
+2026-12-16T10:39:43.4104426Z shell: /usr/bin/bash -e {0}
+2026-12-16T10:39:43.4104831Z env:
+2026-12-16T10:39:43.4105241Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-16T10:39:43.4105779Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-16T10:39:43.4106258Z ##[endgroup]
+2026-12-16T10:39:44.8497122Z ##[group]Run chmod +x java_linter.sh
+2026-12-16T10:39:44.8497511Z [36;1mchmod +x java_linter.sh[0m
+2026-12-16T10:39:44.8497875Z [36;1m./java_linter.sh NumberCalculator.java[0m
+2026-12-16T10:39:44.8518285Z shell: /usr/bin/bash -e {0}
+2026-12-16T10:39:44.8518622Z env:
+2026-12-16T10:39:44.8519326Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-16T10:39:44.8519815Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-16T10:39:44.8520290Z ##[endgroup]
+2026-12-16T10:39:44.8739708Z Zeilen: 24
+2026-12-16T10:39:44.8740192Z Methoden: 0
+2026-12-16T10:39:44.8740640Z System.out.println Vorkommen: 2
+2026-12-16T10:39:44.8741931Z Verstöße gegen Formatierungsrichtlinie (2): 0
+2026-12-16T10:39:44.8875256Z Post job cleanup.
+2026-12-16T10:39:45.0002305Z (node:2177) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-16T10:39:45.0003010Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-16T10:39:45.0178387Z Post job cleanup.
+2026-12-16T10:39:45.0940156Z [command]/usr/bin/git version
+2026-12-16T10:39:45.0973342Z git version 2.56.1
+2026-12-16T10:39:45.1000506Z Temporarily overriding HOME='/home/runner/work/_temp/848b6654-9c19-4361-a85c-e7a469214a9a' before making global git config changes
+2026-12-16T10:39:45.1002244Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-16T10:39:45.1011407Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Programmentwicklung-/Programmentwicklung-
+2026-12-16T10:39:45.1042537Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-16T10:39:45.1068880Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-16T10:39:45.1291126Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-16T10:39:45.1308825Z http.https://github.com/.extraheader
+2026-12-16T10:39:45.1318421Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-16T10:39:45.1360753Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-16T10:39:45.1581325Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-16T10:39:45.1619588Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-16T10:39:45.1934272Z Cleaning up orphan processes
+2026-12-16T10:39:45.2204345Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-java@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
