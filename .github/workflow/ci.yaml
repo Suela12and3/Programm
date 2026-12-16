@@ -1,0 +1,38 @@
+name: Java Build and Lint Workflow
+
+# Bei jedem Push auf den Branch 'main' soll der Workflow startenn
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build-and-lint:
+    # Startet auf einer frischen Ubuntu-VM
+    runs-on: ubuntu-latest
+
+    steps:
+      # 1. Lädt den Code aus dem Repository auf die Ubuntu-VM herunter
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      # 2. Installiert Java (JDK 21) auf dem Runner
+      - name: Java (JDK) einrichten
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+
+      # 3. Schreibt die installierte Java-Version in den Workflow-Log
+      - name: Java-Version prüfen
+        run: java -version
+
+      # 4. Kompiliert die NumberCalculator.java
+      - name: NumberCalculator kompilieren
+        run: javac NumberCalculator.java
+
+      # 5. Macht den Linter ausführbar und prüft die Java-Datei
+      - name: Statischen Bash-Linter ausführen
+        run: |
+          chmod +x java_linter.sh
+          ./java_linter.sh NumberCalculator.java
