@@ -1,0 +1,34 @@
+name: Holiday Countdown
+
+on:
+  push:
+
+jobs:
+  countdown:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Calculate days until Christmas and log message
+        env:
+          TZ: Europe/Berlin
+        run: |
+          today_epoch=$(date -d "$(date +%Y-%m-%d)" +%s)
+          year=$(date +%Y)
+          christmas_date="${year}-12-24"
+          christmas_epoch=$(date -d "$christmas_date" +%s)
+
+          if [ "$today_epoch" -gt "$christmas_epoch" ]; then
+            next_year=$((year + 1))
+            christmas_epoch=$(date -d "${next_year}-12-24" +%s)
+          fi
+
+          days_left=$(( (christmas_epoch - today_epoch) / 86400 ))
+          dow=$(date +%u) # 1=Montag ... 7=Sonntag
+
+          case "$dow" in
+            1) echo ":( Montag.... Aber nur noch ${days_left} Tage bis Weihnachten!" ;;
+            2) echo "Guten Morgen! Es sind noch ${days_left} Tage übrig bis Weihnachten!" ;;
+            3) echo "Halbzeit! Es sind noch ${days_left} Tage übrig bis Weihnachten!" ;;
+            4) echo "Die Woche ist nun fast geschafft! Und nur noch ${days_left} Tage bis Weihnachten!" ;;
+            5) echo "Deploy deine Arbeit und lass die CI/CD am Wochenende arbeiten! In nur ${days_left} Tagen ist Weihnachten! :)" ;;
+            6|7) echo "Genieß besser das Wochenende statt zu committen! Und bald die Ferien, in x Tagen ist Weihnachten!" | sed "s/x/${days_left}/" ;;
+          esac
